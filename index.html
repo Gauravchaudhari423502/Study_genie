@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyGenie AI Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --brand-primary: #059669; /* Emerald 600 */
+        --brand-primary-dark: #047857; /* Emerald 700 */
+        --brand-primary-light: #34d399; /* Emerald 400 */
+        --brand-primary-lightest: #d1fae5; /* Emerald 100 */
+
+        --brand-dark: #1f2937; /* Gray 800 */
+        --brand-dark-accent: #374151; /* Gray 700 */
+        
+        --brand-background: #f8fafc; /* Slate 50 */
+        --brand-text-dark: #1e293b; /* Slate 800 */
+        --brand-text-light: #475569; /* Slate 600 */
+        
+        --brand-success: #16a34a; /* Green 600 */
+        --brand-success-light: #dcfce7; /* Green 100 */
+      }
+      .dark {
+        --brand-background: #111827; /* Gray 900 */
+        --brand-surface: #1f2937; /* Gray 800 - Used for cards, modals */
+        --brand-border: #374151; /* Gray 700 - Used for borders */
+        --brand-text-dark: #f9fafb; /* Gray 50 */
+        --brand-text-light: #9ca3af; /* Gray 400 */
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--brand-background);
+        color: var(--brand-text-dark);
+      }
+      /* For 3D card flip effect */
+      .perspective-1000 { perspective: 1000px; }
+      .transform-style-preserve-3d { transform-style: preserve-3d; }
+      .rotate-y-180 { transform: rotateY(180deg); }
+      .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.15.0",
+    "recharts": "https://esm.sh/recharts@^3.1.2",
+    "jspdf": "https://esm.sh/jspdf@^2.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
